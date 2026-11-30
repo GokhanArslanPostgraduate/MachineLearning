@@ -1,0 +1,10 @@
+Method,Model,Cohort,Samples,Accuracy,F1_Macro,MCC,ROC_AUC
+Rank_ECDF,Logistic_Regression,Golub_Internal_Test,34,0.9118,0.9051,0.8266,0.9964
+Rank_ECDF,Logistic_Regression,External_GSE6891_26713,648,0.8534,0.8057,0.6693,0.9803
+Rank_ECDF,Logistic_Regression,External_GSE13159,1158,0.9318,0.9317,0.8666,0.9748
+Rank_ECDF,Linear_SVM,Golub_Internal_Test,34,0.9118,0.9051,0.8266,0.9964
+Rank_ECDF,Linear_SVM,External_GSE6891_26713,648,0.8117,0.7638,0.6141,0.989
+Rank_ECDF,Linear_SVM,External_GSE13159,1158,0.9283,0.9277,0.8573,0.9797
+Rank_ECDF,Random_Forest,Golub_Internal_Test,34,0.9412,0.9393,0.8786,0.9964
+Rank_ECDF,Random_Forest,External_GSE6891_26713,648,0.2469,0.237,0.1251,0.9582
+Rank_ECDF,Random_Forest,External_GSE13159,1158,0.5872,0.4692,0.2486,0.9618
