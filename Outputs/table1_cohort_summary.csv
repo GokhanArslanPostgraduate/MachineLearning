@@ -1,0 +1,5 @@
+Cohort,Platform,Total_Samples,ALL_Count,AML_Count,AML_Ratio_Pct
+Golub (Train),GPL31,38,27,11,28.9
+Golub (Internal Test),GPL31,34,20,14,41.2
+External GSE6891+26713,GPL570,648,117,531,81.9
+External GSE13159,GPL570,1158,616,542,46.8
